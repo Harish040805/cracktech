@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrackTech | Tech Foundations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #ffffff;
+            --bg-sidebar: #f8fafc;
+            --primary: #2f8d46; 
+            --secondary: #1e293b;
+            --text-main: #1e293b;
+            --text-light: #64748b;
+            --border: #e2e8f0;
+            --accent: #eff6ff;
+            --figma: #a259ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            display: flex;
+            height: 100vh;
+        }
+
+        /* Sidebar Navigation */
+        .sidebar {
+            width: 260px;
+            background-color: var(--bg-sidebar);
+            border-right: 1px solid var(--border);
+            padding: 2rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 2.5rem;
+            text-decoration: none;
+            display: block;
+        }
+
+        .nav-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .sidebar a {
+            padding: 0.75rem 1rem;
+            text-decoration: none;
+            color: var(--text-main);
+            border-radius: 8px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+            display: block;
+        }
+
+        .sidebar a:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            overflow-y: auto;
+            padding: 4rem;
+        }
+
+        .content-wrapper {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content:target {
+            display: block;
+            animation: slideUp 0.4s ease-out;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Uniform Content Styles */
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin: 2.5rem 0 1rem 0;
+            color: var(--primary);
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1.25rem;
+            color: var(--text-main);
+            font-size: 1.1rem;
+        }
+
+        ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .info-card {
+            background: var(--accent);
+            padding: 1.5rem;
+            border-left: 4px solid var(--primary);
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+
+        .figma-accent h1, .figma-accent h2 {
+            color: var(--figma);
+        }
+        
+        .figma-accent .info-card {
+            background: #fdf4ff;
+            border-left-color: var(--figma);
+        }
+
+        /* Welcome Screen */
+        #welcome {
+            text-align: center;
+            padding-top: 10vh;
+        }
+
+        main:has(.tab-content:target) #welcome {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <a href="#" class="logo">CrackTech</a>
+        
+        <nav>
+            <p class="nav-label">Intelligence</p>
+            <br>
+            <a href="#ai">Artificial Intelligence</a>
+	    <a href="#advaipara">Advanced AI Paradigms</a>
+            <a href="#ml">Machine Learning</a>
+            <a href="#dl">Deep Learning</a>
+            
+            <p class="nav-label" style="margin-top: 1.5rem;">Systems</p>
+            <br>
+            <a href="#blockchain">Blockchain</a>
+            
+            <p class="nav-label" style="margin-top: 1.5rem;">Creative</p>
+            <br>
+            <a href="#uiux">UI/UX Design</a>
+            <a href="#figma">Figma Mastery</a>
+        </nav>
+    </aside>
+
+    <main>
+        <div class="content-wrapper">
+            <section id="welcome">
+                <h1>Master the Foundations</h1>
+                <p>Welcome to CrackTech. Explore the fundamental building blocks of modern technology and design through our structured curriculum.</p>
+            </section>
+
+            <section id="ai" class="tab-content">
+                <h1>Artificial Intelligence</h1>
+                <p>AI is the broadest term for systems that perform tasks normally requiring human intelligence. It is the science of making machines simulation-capable of human-like reasoning.</p>
+                
+                
+
+                <h2>Core Concepts</h2>
+                <p>Engineers use the <strong>PEAS Framework</strong> to define how an AI agent operates within its world:</p>
+                <ul>
+                    <li><strong>Performance:</strong> The success metrics for the agent's goals.</li>
+                    <li><strong>Environment:</strong> The physical or digital world where the agent exists.</li>
+                    <li><strong>Actuators:</strong> The tools the agent uses to perform actions.</li>
+                    <li><strong>Sensors:</strong> The inputs used to perceive the environment.</li>
+                </ul>
+<h2>Modern AI Interaction</h2>
+<p>As AI evolved from simple models to Large Language Models (LLMs), the way we communicate with machines changed from writing code to using natural language.</p>
+
+<ul>
+    <li>
+        <strong>What is a Prompt?</strong> 
+        A prompt is the specific input, instruction, or question you provide to an AI model to get a result. It serves as the "starting point" that guides the AI's response.
+    </li>
+    <li>
+        <strong>What is Prompting?</strong> 
+        Prompting is the art and science of crafting these inputs. It involves using specific techniques—like providing context, setting a persona, or giving examples—to ensure the AI produces the most accurate and useful output.
+    </li>
+    <li>
+        <strong>What is Vibe Coding?</strong> 
+        A modern term for high-level software development where the "developer" describes the desired outcome, visual style, and "feel" (the vibe) to an AI coding agent, which then handles the complex syntax and implementation. It shifts the focus from writing every line of code to supervising the overall direction and logic.
+    </li>
+</ul>
+
+<div class="info-card">
+    <strong>Pro-Tip:</strong> In Vibe Coding, your ability to provide clear <strong>prompts</strong> is more important than your knowledge of specific programming syntax.
+</div>
+</section>
+<section id="advaipara" class="tab-content">
+<h1>Advanced AI Paradigms</h1>
+<p>Modern AI is shifting from systems that simply "predict" to systems that can "create" and "act" independently.</p>
+
+
+
+<ul>
+    <li>
+        <strong>Generative AI (GenAI):</strong> 
+        This is a type of AI focused on <strong>creation</strong>. Unlike traditional AI that classifies data (e.g., "is this a cat?"), Generative AI creates new content—including text, images, code, and audio—by learning patterns from existing data. 
+        <br><em>Example: ChatGPT (Text), Midjourney (Images).</em>
+    </li>
+    <li>
+        <strong>Agentic AI:</strong> 
+        This represents the shift from AI as a "tool" to AI as a <strong>worker</strong>. Agentic AI refers to systems (AI Agents) that can reason, set their own goals, and use external tools to complete complex tasks without step-by-step human intervention. 
+        <br><em>Example: An AI that doesn't just write an email, but researches a prospect, schedules the meeting in your calendar, and sets a reminder.</em>
+    </li>
+</ul>
+
+<div class="info-card">
+    <strong>The Key Difference:</strong> While <strong>Generative AI</strong> provides you with an answer or an asset, <strong>Agentic AI</strong> provides you with a completed objective.
+</div>
+            </section>
+
+            <section id="ml" class="tab-content">
+                <h1>Machine Learning</h1>
+                <p>Machine Learning (ML) focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy over time.</p>
+                
+                
+
+                <h2>Types of Learning</h2>
+                <ul>
+                    <li><strong>Supervised:</strong> Training a model on a labeled dataset (Inputs with known answers).</li>
+                    <li><strong>Unsupervised:</strong> Finding hidden patterns or intrinsic structures in input data without labels.</li>
+                    <li><strong>Reinforcement:</strong> An area of machine learning concerned with how intelligent agents ought to take actions in an environment to maximize cumulative reward.</li>
+                </ul>
+            </section>
+
+            <section id="dl" class="tab-content">
+                <h1>Deep Learning</h1>
+                <p>Deep Learning is a subset of machine learning that is based on artificial neural networks with representation learning.</p>
+                
+                
+
+[Image of Artificial Neural Network layers: Input, Hidden, and Output layers]
+
+
+                <h2>Neural Network Architecture</h2>
+                <p>The "Deep" in Deep Learning refers to the number of layers through which the data is transformed:</p>
+                <ul>
+                    <li><strong>Input Layer:</strong> Where the initial data is received.</li>
+                    <li><strong>Hidden Layers:</strong> Where complex mathematical weight adjustments and feature extraction occur.</li>
+                    <li><strong>Output Layer:</strong> Where the final prediction or classification is produced.</li>
+                </ul>
+            </section>
+
+            <section id="blockchain" class="tab-content">
+                <h1>Blockchain</h1>
+                <p>Blockchain is a shared, immutable ledger that facilitates the process of recording transactions and tracking assets in a business network.</p>
+                
+                
+
+[Image of how a blockchain works: Transaction, Block, Verification, Chain]
+
+
+                <h2>Foundational Pillars</h2>
+                <ul>
+                    <li><strong>Distributed Ledger:</strong> All network participants have access to the distributed ledger and its immutable record of transactions.</li>
+                    <li><strong>Immutable Records:</strong> No participant can change or tamper with a transaction after it has been recorded to the shared ledger.</li>
+                    <li><strong>Smart Contracts:</strong> To speed transactions, a set of rules—called a smart contract—is stored on the blockchain and executed automatically.</li>
+                </ul>
+            </section>
+
+            <section id="uiux" class="tab-content">
+                <h1>UI/UX Design</h1>
+                <p>UI and UX design are two of the most often confused and clumped together terms in web and app design. While they go hand in hand, the roles themselves are quite different.</p>
+                
+                
+
+[Image of UI vs UX Venn diagram]
+
+
+                <h2>The Design Process</h2>
+                <ul>
+                    <li><strong>UX (User Experience):</strong> Focuses on the logical side of the journey. It involves wireframing, user testing, and persona building.</li>
+                    <li><strong>UI (User Interface):</strong> Focuses on the visual side. It involves choosing color palettes, typography, and creating pixel-perfect layouts.</li>
+                </ul>
+            </section>
+
+            <section id="figma" class="tab-content figma-accent">
+                <h1>Figma Mastery</h1>
+                <p>Figma is a collaborative web application for interface design, with additional offline features enabled by desktop applications for macOS and Windows.</p>
+                
+                <div class="info-card">
+                    <strong>Real-time Collaboration:</strong> Figma's standout feature is the ability for multiple people to edit the same file simultaneously, making it the industry leader for design teams.
+                </div>
+
+                <h2>Core Features</h2>
+                <ul>
+                    <li><strong>Auto Layout:</strong> Create designs that grow to fill or shrink to fit, and reflow as their contents change.</li>
+                    <li><strong>Components & Variants:</strong> Build a library of reusable design elements to maintain consistency across entire projects.</li>
+                </ul>
+
+                <h2>Prototyping</h2>
+                <p>Prototyping is the process of turning static designs into interactive simulations. It allows designers to show how a user would actually move through an application before a single line of code is written.</p>
+                <ul>
+                    <li><strong>Interactions:</strong> Define what happens when a user clicks, drags, or hovers over an element.</li>
+                    <li><strong>Transitions:</strong> Control the visual movement between screens, such as sliding, dissolving, or smart-animating elements.</li>
+                    <li><strong>User Feedback:</strong> Use prototypes to conduct usability testing and gather feedback on the flow and feel of the product early in the development cycle.</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>
